@@ -9,9 +9,6 @@ Learn everything you need to know about `for` and `while` loops in Python — in
 
 ## 📁 Class Resources
 
-- 💻 **Class Code**:  
-  [GitHub Repository](https://github.com/bishaldsrija08/loopsMCC)
-
 - 🖼️ **Class Presentation**:  
   [View on Canva](https://www.canva.com/design/DAGr5649tNI/k2vFxDweawSRwgaotODcYg/edit?utm_content=DA[…]m_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
